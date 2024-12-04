@@ -111,6 +111,7 @@ TGA内存映像垂直翻转
     bool tgai_flip_horizontally(TGAImage img);
 ### tgai_read_file
 读TGA文件到内存中
+
     bool tgai_read_file(TGAImage img, const char *filename);
 ### tgai_write_tga_file
 把TGA内存映像写入文件中
