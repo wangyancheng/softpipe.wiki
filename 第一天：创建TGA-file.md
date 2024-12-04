@@ -42,6 +42,8 @@ Truevision TGA,通常称为TARGA,是由Truevision科技公司开发的光栅图�
     end
 ### 解压缩
 其方法为逐一读取整数（以C表示）与资料（以B表示），将C与B的二进制码分别转成十进制整数以及原始资料符号，最后输出共C次资料B，即完成一次资料解压缩；接着重复上述步骤，完成所有资料输出。
+
+_参考：https://zh.wikipedia.org/wiki/%E6%B8%B8%E7%A8%8B%E7%BC%96%E7%A0%81_
 # 主要数据结构
 ### TGAColor
      typedef struct{
