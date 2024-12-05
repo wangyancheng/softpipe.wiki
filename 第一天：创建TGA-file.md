@@ -117,3 +117,5 @@ TGA内存映像垂直翻转
 把TGA内存映像写入文件中
 
     bool tgai_write_tga_file(TGAImage img, const char *filename, bool rle);
+
+_代码：https://github.com/wangyancheng/softpipe/tree/cfba3053e7da29c0b9623f75f8bd68e9b501f9a6_
