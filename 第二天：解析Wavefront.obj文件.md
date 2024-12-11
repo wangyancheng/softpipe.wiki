@@ -104,4 +104,4 @@ OBJ文件格式是表示三维几何图形的简单数据格式，包含每个�
 
 https://en.wikipedia.org/wiki/Wavefront_.obj_file
 
-https://en.wikipedia.org/wiki/Wavefront_.obj_file
+https://github.com/bitnenfer/objpar
